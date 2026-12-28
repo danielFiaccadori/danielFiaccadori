@@ -8,9 +8,8 @@
   
 </div>
 
-- 🖥️ Currently on track to become a **fullstack developer**
-- 🧑‍🔬 Graduating in **Computer Science**
-- 🚌 Working on an undergraduate research project to improve transportation management services
+- 🖥️ Fullstack developer (Java/Spring + React)
+- 🧑‍🔬 Graduated in **Computer Science**
 - ⛏🧱 My favorite hobby is making Mods for Minecraft
 - 🎹 I'm also a musicist and music teacher
 
